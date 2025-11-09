@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini Fusion Node",
+  "description": "An intuitive and multilingual web tool that uses the Google Gemini 2.5 Flash image model to generate static images. The creation process is based on \"mixing\" (synthesis) of provided reference images and a text prompt.",
+  "requestFramePermissions": []
+}
